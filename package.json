@@ -1,0 +1,13 @@
+{
+  "name": "plv3-avance-terminaciones",
+  "version": "1.0.0",
+  "description": "Tablero de avance terminaciones PLV3 para Railway",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
